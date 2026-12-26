@@ -29,6 +29,7 @@
 | [0055-jump-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/EvanLeongDS/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/EvanLeongDS/Leetcode/tree/master/0072-edit-distance) |
+| [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0312-burst-balloons](https://github.com/EvanLeongDS/Leetcode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/EvanLeongDS/Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -218,6 +219,7 @@
 | [0066-plus-one](https://github.com/EvanLeongDS/Leetcode/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/EvanLeongDS/Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/EvanLeongDS/Leetcode/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0371-sum-of-two-integers](https://github.com/EvanLeongDS/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/EvanLeongDS/Leetcode/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/EvanLeongDS/Leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -377,6 +379,7 @@
 | [0133-clone-graph](https://github.com/EvanLeongDS/Leetcode/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/EvanLeongDS/Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/EvanLeongDS/Leetcode/tree/master/0207-course-schedule) |
+| [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0310-minimum-height-trees](https://github.com/EvanLeongDS/Leetcode/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/EvanLeongDS/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
@@ -432,10 +435,12 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
 ## Memoization
 |  |
