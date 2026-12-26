@@ -32,6 +32,7 @@
 | [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0312-burst-balloons](https://github.com/EvanLeongDS/Leetcode/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
+| [0343-integer-break](https://github.com/EvanLeongDS/Leetcode/tree/master/0343-integer-break) |
 | [0435-non-overlapping-intervals](https://github.com/EvanLeongDS/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/EvanLeongDS/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -220,6 +221,7 @@
 | [0202-happy-number](https://github.com/EvanLeongDS/Leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/EvanLeongDS/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
+| [0343-integer-break](https://github.com/EvanLeongDS/Leetcode/tree/master/0343-integer-break) |
 | [0371-sum-of-two-integers](https://github.com/EvanLeongDS/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/EvanLeongDS/Leetcode/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/EvanLeongDS/Leetcode/tree/master/0523-continuous-subarray-sum) |
