@@ -7,10 +7,12 @@ class Solution:
         for i in range(n):
             dp[i][i] = piles[i]
         
-        for i in range(n, -1, -1):
+        for i in range(n - 1, -1, -1):
             for j in range(i + 1, n):
                 # take first or last 
-                dp[i][j] = max(dp[i-1][j], dp[i][j-1])
+                take_left  = piles[i] - dp[i + 1][j]
+                take_right = piles[j] - dp[i][j - 1]
+                dp[i][j] = max(take_left, take_right)
         
         print(dp)
         if dp[0][n-1] > 0:
