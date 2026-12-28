@@ -35,6 +35,7 @@
 | [0343-integer-break](https://github.com/EvanLeongDS/Leetcode/tree/master/0343-integer-break) |
 | [0435-non-overlapping-intervals](https://github.com/EvanLeongDS/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/EvanLeongDS/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Array
 |  |
@@ -84,6 +85,7 @@
 | [0953-verifying-an-alien-dictionary](https://github.com/EvanLeongDS/Leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/EvanLeongDS/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/EvanLeongDS/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/EvanLeongDS/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1631-path-with-minimum-effort](https://github.com/EvanLeongDS/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/EvanLeongDS/Leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
@@ -439,6 +441,7 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/EvanLeongDS/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/EvanLeongDS/Leetcode/tree/master/0322-coin-change) |
+| [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -448,4 +451,8 @@
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
