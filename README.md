@@ -35,6 +35,7 @@
 | [0343-integer-break](https://github.com/EvanLeongDS/Leetcode/tree/master/0343-integer-break) |
 | [0435-non-overlapping-intervals](https://github.com/EvanLeongDS/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/EvanLeongDS/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 | [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Array
@@ -81,6 +82,7 @@
 | [0735-asteroid-collision](https://github.com/EvanLeongDS/Leetcode/tree/master/0735-asteroid-collision) |
 | [0752-open-the-lock](https://github.com/EvanLeongDS/Leetcode/tree/master/0752-open-the-lock) |
 | [0846-hand-of-straights](https://github.com/EvanLeongDS/Leetcode/tree/master/0846-hand-of-straights) |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/EvanLeongDS/Leetcode/tree/master/0912-sort-an-array) |
 | [0953-verifying-an-alien-dictionary](https://github.com/EvanLeongDS/Leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/EvanLeongDS/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -227,6 +229,7 @@
 | [0371-sum-of-two-integers](https://github.com/EvanLeongDS/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/EvanLeongDS/Leetcode/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/EvanLeongDS/Leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/EvanLeongDS/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Matrix
@@ -455,4 +458,16 @@
 |  |
 | ------- |
 | [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
