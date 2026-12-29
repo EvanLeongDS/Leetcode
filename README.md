@@ -38,6 +38,7 @@
 | [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 | [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 ## Array
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/EvanLeongDS/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/EvanLeongDS/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1049-last-stone-weight-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1049-last-stone-weight-ii) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/EvanLeongDS/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1631-path-with-minimum-effort](https://github.com/EvanLeongDS/Leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/EvanLeongDS/Leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
@@ -231,6 +233,7 @@
 | [0523-continuous-subarray-sum](https://github.com/EvanLeongDS/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/EvanLeongDS/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/EvanLeongDS/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Matrix
 |  |
@@ -326,6 +329,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/EvanLeongDS/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/EvanLeongDS/Leetcode/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/EvanLeongDS/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/EvanLeongDS/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Monotonic Stack
 |  |
@@ -462,12 +466,15 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 ## Game Theory
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 ## Zero-Sum Game
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/EvanLeongDS/Leetcode/tree/master/0877-stone-game) |
+| [1140-stone-game-ii](https://github.com/EvanLeongDS/Leetcode/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->
