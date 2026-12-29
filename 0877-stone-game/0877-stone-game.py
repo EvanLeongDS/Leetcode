@@ -1,17 +1,19 @@
 class Solution:
     def stoneGame(self, piles: list[int]) -> bool:
         # if its positive alice wins if its negative bob wins 
-
-        dp = [[0 for _ in range(len(piles))] for _ in range(len(piles))]
+        # have the top right corner be the full piles and have all the others build up to it 
         n = len(piles)
+        dp = [[0 for _ in range(n)] for _ in range(n)]
+
+        # base case: if there is one stone just take it 
         for i in range(n):
             dp[i][i] = piles[i]
         
-        for i in range(n - 1, -1, -1):
+        # build the dp table all the way up to the top right 
+        for i in range(n, -1, -1):
             for j in range(i + 1, n):
-                # take first or last 
-                take_left  = piles[i] - dp[i + 1][j]
-                take_right = piles[j] - dp[i][j - 1]
+                take_left = piles[i] - dp[i+1][j]
+                take_right = piles[j] - dp[i][j-1] 
                 dp[i][j] = max(take_left, take_right)
         
         print(dp)
