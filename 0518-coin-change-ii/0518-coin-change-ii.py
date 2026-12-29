@@ -1,23 +1,22 @@
 class Solution:
-    def change(self, amount: int, coins: List[int]) -> int:
-        m = len(coins)
-        n = amount
-        # establish empty dp table 
-        dp = [[0 for _ in range(n + 1)] for _ in range(m + 1)]
+    def change(self, amount: int, coins: list[int]) -> int:
 
-        # base case
-        dp[0][0] = 1 # when we hit this base case return 1 therefore done
+        
+        n = len(coins)
+        dp = [[0 for _ in range(amount + 1)] for _ in range(n)]  # dp[coin][amount]
 
-        # build table
-        # recurrence is to take a coin or to not take it 
-        for i in range(1, m + 1):
-            for j in range(n + 1):
-                dp[i][j] = dp[i-1][j] # factor in alternative coins
-                if coins[i-1] <= j:
-                    dp[i][j] += dp[i][j - coins[i-1]]
-        return dp[m][n]
+        # base case for table
+        for i in range(n):
+            dp[i][0] = 1 # 0 ways to make 0 coins is 1 combination
 
+        # build table 
+        for c in range(n):
+            for a in range(1, amount + 1):
+                skip = dp[c-1][a]
+                if coins[c] <= a:
+                    use = dp[c][a - coins[c]]
+                else:
+                    use = 0
+                dp[c][a] = skip + use # skip and take
 
-# Synced seamlessly with LeetHub Pro
-# Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-# Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
+        return dp[n-1][amount]
